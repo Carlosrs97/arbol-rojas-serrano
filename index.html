@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Árbol Rojas Serrano</title>
+<meta name="claude:search" content="Árbol genealógico familiar con dos ramas, Badajoz y Sevilla, sobre campos azul y carmín. Cuenta quiénes eran los bisabuelos, qué antepasados más antiguos son posibles, qué falta por preguntar en casa y qué documentos pedir, con fuentes. También: genealogía, historia familiar, family tree.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="La historia de nuestra familia, de Badajoz y Sevilla.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15131a);--ink:light-dark(#1d1a24,#f1eef5);--soft:light-dark(#5a5466,#b9b2c6);--line:light-dark(#d9d5e0,#3a3545);--azul:light-dark(#1b4b9b,#16386f);--carmin:light-dark(#a51d3f,#741730);--card:light-dark(#fff,#221e2a);--sol:#f2c230;--azulT:light-dark(#1b4b9b,#8db4f5);--carT:light-dark(#a51d3f,#f58ca4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",Candara,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.5vw,52px)}h2{font-size:clamp(27px,3.6vw,36px)}h3{font-size:22px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding:clamp(32px,4.5vw,60px) max(5vw,16px)}
+.lead{margin-top:12px}.az{background:var(--azul);color:#fff}.ca{background:var(--carmin);color:#fff}.so{background:var(--sol);color:#1d1a24}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--m,250px)),1fr));gap:26px 32px;margin-top:26px}.g h3{margin-bottom:6px}
+.scroll{overflow-x:auto;display:flex;gap:22px;margin-top:18px;padding-bottom:4px}.scroll a{flex:none;padding:10px 0;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header p{margin-top:12px;font-size:19px;color:var(--soft)}
+header .w{padding-bottom:24px}
+.tree{display:grid;grid-template-columns:1fr 1fr}
+.side{color:#fff;padding:24px max(2vw,14px) 0;display:flex;flex-direction:column}
+.a{background:var(--azul)}.c{background:var(--carmin)}
+.side>h2{font-size:26px;margin-bottom:18px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1}
+.col{display:flex;flex-direction:column}
+.p{background:var(--card);color:var(--ink);border-radius:8px;padding:10px 12px;line-height:1.28}
+.p b{display:block;font-size:17px}.p span{display:block;color:var(--soft);font-size:15px;margin-top:3px}
+.p+.p{margin-top:8px}
+.up{font-size:15px;line-height:1.3;margin-bottom:10px;min-height:3.9em;display:flex;flex-direction:column;justify-content:flex-end}
+.ln{width:3px;height:22px;background:#fff;margin:0 auto;flex:none}
+.col .ln.g{flex:1;min-height:22px}
+.par{width:min(100%,330px);margin:0 auto;text-align:center}
+.yo{background:linear-gradient(90deg,var(--azul) 50%,var(--carmin) 50%);padding:0 0 34px}
+.yo .p{background:var(--sol);color:#1d1a24;width:min(100%,330px);margin:auto;text-align:center}.yo .p span{color:#3b3318}.yo .p b{font-size:22px}
+.join{height:26px;width:calc(50% + 3px);margin:0 auto;border:3px solid #fff;border-top:0}
+.join+.ln{height:20px}
+@media(max-width:760px){.tree{grid-template-columns:1fr}.side{padding-bottom:24px}.yo{background:var(--bg);padding:0 16px}.join,.join+.ln,.side>.par+.ln{display:none}.yo .p{margin-top:24px}}
+</style>
+<header><div class="w"><h1>Árbol Rojas Serrano</h1>
+<p>Nuestra familia viene de Badajoz, Sevilla y Lora del Río. Los ocho bisabuelos de Carlos ya tienen nombre. Ahora buscamos a los padres de cada uno, y para eso hace falta lo que recordéis en casa.</p>
+<nav class="scroll" aria-label="Secciones"><a href="#arbol">El árbol</a><a href="#quienes">Quiénes eran</a><a href="#hinchado">Los Hinchado</a><a href="#landero">Los Gómez-Landero</a><a href="#preguntas">Lo que falta</a><a href="#papeles">Los papeles</a><a href="#fuentes">Fuentes</a></nav></div></header>
+<main>
+<div id="arbol"></div><section aria-label="Árbol genealógico">
+<div class="tree">
+ <div class="side a"><h2>Rama paterna, Badajoz</h2>
+  <div class="pair">
+   <div class="col"><div class="up">Sus padres: por averiguar</div>
+    <div class="p"><b>Manuel Rojas</b><span>Comerciante. Falta su segundo apellido</span></div>
+    <div class="p"><b>Sabina Torres</b><span>Ama de casa. Falta su segundo apellido</span></div>
+    <div class="ln g"></div>
+    <div class="p"><b>Manuel Rojas Torres</b><span>Badajoz, 28 de mayo de 1945 – 29 de marzo de 2000. Ingeniero técnico industrial, alcalde de Badajoz de 1983 a 1991</span></div>
+   </div>
+   <div class="col"><div class="up">Posibles padres de Vicente: Rafael Hinchado Romero y Aurelia Agui(lar)</div>
+    <div class="p"><b>Vicente Hinchado Aguilar</b><span>Mecánico de bicicletas</span></div>
+    <div class="p"><b>María Deogracias</b><span>Ama de casa. Falta su segundo apellido</span></div>
+    <div class="ln g"></div>
+    <div class="p"><b>Marisol Hinchado Deogracias</b><span>Nacida en Badajoz</span></div>
+   </div>
+  </div>
+  <div class="ln"></div><div class="p par"><b>Carlos Rojas Hinchado</b><span>Padre, nacido en Badajoz</span></div><div class="ln"></div>
+ </div>
+ <div class="side c"><h2>Rama materna, Sevilla</h2>
+  <div class="pair">
+   <div class="col"><div class="up">Padres de Dolores: un Sánchez y una Carballo (por confirmar)</div>
+    <div class="p"><b>Benjamín Serrano</b><span>Falta su segundo apellido</span></div>
+    <div class="p"><b>Dolores Sánchez Carballo</b><span>Lora del Río, 22 de mayo de 1918 (fecha por confirmar). Bailaora de flamenco, tuvo un bar</span></div>
+    <div class="ln g"></div>
+    <div class="p"><b>Benjamín Serrano Sánchez</b><span>Sevilla, 18 de mayo de 1952 – 20 de octubre de 1994</span></div>
+   </div>
+   <div class="col"><div class="up">Sus padres: por averiguar</div>
+    <div class="p"><b>Francisco Gómez-Landero</b><span>Badajoz, abril de 1902 (por confirmar). Conductor de camiones de la Cruzcampo. Falta su segundo apellido</span></div>
+    <div class="p"><b>Consuelo Aguilar</b><span>Badajoz, 10 de junio de 1912. La llamaban Dolores, o al revés. Crio a 12 hijos. Falta su segundo apellido</span></div>
+    <div class="ln g"></div>
+    <div class="p"><b>Dolores Gómez-Landero Aguilar</b><span>Nacida en Sevilla</span></div>
+   </div>
+  </div>
+  <div class="ln"></div><div class="p par"><b>Silvia Serrano Gómez-Landero</b><span>Madre, nacida en Sevilla</span></div><div class="ln"></div>
+ </div>
+</div>
+<div class="yo"><div class="join"></div><div class="ln"></div><div class="p"><b>Carlos Rojas Serrano</b><span>Nacido en Sevilla</span></div></div>
+</section>
+
+<style>
+.man{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 48px;margin-top:26px}
+.man dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;align-content:start}
+.man dt{font:800 24px/1.2 Alegreya,Georgia,serif;color:var(--azulT)}.man dd{margin:0;padding-top:2px}
+.man p+p{margin-top:12px}@media(max-width:760px){.man{grid-template-columns:minmax(0,1fr)}}
+.q b{display:block;color:var(--soft);font-weight:500}
+</style>
+<section id="quienes"><div class="w"><h2>Quiénes eran</h2>
+<div class="man"><div><h3>Manuel Rojas Torres, alcalde de Badajoz</h3>
+<p class="lead">Abuelo de Carlos. Nació en Badajoz y se crio alrededor de la plaza de San Andrés. Fue ingeniero técnico industrial, miembro fundador del PSOE y de UGT en la provincia, y candidato al Congreso en 1977.</p>
+<p>De joven salió en la murga El Guatinay. Como alcalde impulsó el Carnaval: con él, el martes de Carnaval pasó a ser fiesta local. Hoy llevan su nombre una avenida, un puente sobre el Rivillas y el Palacio de Congresos, y tiene un busto pagado por suscripción popular.</p>
+<p>La Fundación CB le dedicó en 2023 el libro <a href="https://dialnet.unirioja.es/servlet/libro?codigo=953543">Manuel Rojas Torres: soñador, bueno y universal</a> y un documental.</p></div>
+<dl><dt>1945</dt><dd>Nace el 28 de mayo</dd><dt>1979</dt><dd>Entra en el Ayuntamiento como concejal</dd><dt>1983</dt><dd>Toma posesión como alcalde el 23 de mayo</dd><dt>1991</dt><dd>Presenta su dimisión en diciembre, por motivos personales</dd><dt>2000</dt><dd>Muere el 29 de marzo, a punto de cumplir 55 años</dd><dt>2008</dt><dd>Se le dedica un busto en Badajoz</dd></dl></div>
+<div class="g q">
+<div><h3>Dolores Sánchez Carballo</h3><p><b>Bisabuela, de Lora del Río</b>Bailaora de flamenco, tuvo su propio bar. En casa se la recuerda como una mujer de carácter e independiente. Nació el 22 de mayo de 1918, creemos.</p></div>
+<div><h3>Francisco Gómez-Landero</h3><p><b>Bisabuelo, de Badajoz</b>Conductor de camiones de la Cruzcampo en Sevilla. Nació hacia abril de 1902.</p></div>
+<div><h3>Consuelo Aguilar</h3><p><b>Bisabuela, de Badajoz</b>Nació el 10 de junio de 1912 y crio a 12 hijos. Se llamaba Consuelo y la llamaban Dolores, o al revés.</p></div>
+<div><h3>Vicente Hinchado Aguilar</h3><p><b>Bisabuelo</b>Mecánico de bicicletas. Se casó con María Deogracias, ama de casa.</p></div>
+<div><h3>Manuel Rojas y Sabina Torres</h3><p><b>Bisabuelos, padres del alcalde</b>Él era comerciante y ella, ama de casa.</p></div>
+<div><h3>Benjamín Serrano</h3><p><b>Bisabuelo</b>Marido de Dolores Sánchez Carballo. Es de quien menos sabemos: faltan su segundo apellido, su pueblo y sus fechas.</p></div>
+</div></div></section>
+
+<style>
+.fam{display:grid;gap:10px;margin-top:26px}.gen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.fam .p{padding:13px 16px}.fam .p+.p{margin-top:0}.fam .v{width:3px;height:16px;background:#fff;margin:0 auto}
+.dash{background:none;color:#fff;border:2px dashed #ffffffb0}.dash span{color:#fff}
+</style>
+<section class="az" id="hinchado"><div class="w"><h2>Los Hinchado Aguilar: posibles tatarabuelos</h2>
+<p class="lead">El 3 de agosto de 1903 bautizaron en Badajoz a un niño que el índice llama <a href="https://www.familysearch.org/ark:/61903/1:1:664F-VL7F?lang=es">Santiago Hinchado Agui</a>. Parece que «Aguilar» quedó cortado. Si es así, tenía los mismos apellidos que Vicente y pudo ser su hermano. La partida de Vicente no ha aparecido todavía.</p>
+<div class="fam">
+<div class="gen"><div class="p"><b>José y Teresa</b><span>Abuelos de Santiago, probablemente por parte de padre</span></div><div class="p"><b>Benito y Carmen</b><span>Abuelos de Santiago, probablemente por parte de madre</span></div></div><div class="v"></div>
+<div class="p"><b>Rafael Hinchado Romero y Aurelia Agui(lar)</b><span>Padres de Santiago. Los padrinos fueron Jesús Hinchado y María Caballero</span></div><div class="v"></div>
+<div class="gen"><div class="p"><b>Santiago Hinchado Agui(lar)</b><span>Nacido el 24 de agosto de 1902, según el índice</span></div><div class="p dash"><b>¿Vicente Hinchado Aguilar?</b><span>Falta la prueba de que fueran hermanos</span></div></div>
+</div>
+<p class="lead">El apellido Hinchado también aparece en el siglo XIX en Barcarrota, Talavera la Real y Oliva de la Frontera.</p></div></section>
+
+<style>
+.tl{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}.tl li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:baseline;border-top:1px solid #ffffff55;padding-top:12px}
+.tl b{font:800 24px/1.1 Alegreya,Georgia,serif}@media(min-width:900px){.tl{grid-template-columns:1fr 1fr;column-gap:48px}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:34px 40px;margin-top:40px}.two .fam{margin-top:16px}
+</style>
+<section class="ca" id="landero"><div class="w"><h2>Los Gómez-Landero: dos siglos de rastro en Badajoz</h2>
+<p class="lead">El apellido Landero se asocia a Alburquerque y aparece en Badajoz desde el siglo XVII. Francisco, el de la Cruzcampo, era de allí. Aún no sabemos quiénes fueron sus padres, así que nadie de esta lista está probado como antepasado.</p>
+<ol class="tl">
+<li><b>1695</b><span>Juan Landero, escribano, vecino de Badajoz</span></li>
+<li><b>1750</b><span>Juan Landero, escribano real del Ayuntamiento de Badajoz</span></li>
+<li><b>1776–87</b><span>Juan Gómez Landero firma como escribano en expedientes de la Orden de Santiago</span></li>
+<li><b>1804</b><span>Juan Gómez-Landero deja el oficio de escribano</span></li>
+<li><b>1828</b><span>Vicente Gómez Landero, presbítero, trabaja en la contaduría de la catedral de Badajoz</span></li>
+<li><b>1829</b><span>Juan Landero, alcalde ordinario de Villar del Rey</span></li>
+<li><b>1842</b><span>Francisco Gómez Landero, militar destinado en Badajoz. También fue concejal</span></li>
+<li><b>1870</b><span>Marcelina Gómez-Landero Padilla, en un expediente del archivo eclesiástico</span></li>
+<li><b>1876</b><span>Josefa Gómez Landero, natural de Alconchel, citada en un expediente de pensión</span></li>
+<li><b>1883</b><span>Nace Alfredo Gómez-Landero Gaytán. Otro árbol sitúa a un Alfredo Gaitán hacia 1900: puede ser la misma persona con la fecha mal</span></li>
+</ol>
+<div class="two">
+<div><h3>Posible rama: Valverde de Leganés</h3><p class="lead">Es la que mejor encaja por fechas.</p><div class="fam">
+<div class="p"><b>Vicente y Catalina Gómez-Landero</b><span>La pareja más antigua de esta rama</span></div><div class="v"></div>
+<div class="p"><b>Juan Gómez-Landero y Carmen Figueroa</b><span>Padres también de Vicente, nacido hacia 1800</span></div><div class="v"></div>
+<div class="p"><b>Juan y Ramona Gómez-Landero</b><span>Él, de Valverde de Leganés</span></div><div class="v"></div>
+<div class="p"><b>Julián (1865), Alfredo Anselmo y Manuel</b><span>Julián tuvo a Alfredo y Ramona. Alfredo Anselmo tuvo cinco hijos, uno en 1914. De Manuel no constan hijos</span></div><div class="v"></div>
+<div class="p dash"><b>¿Francisco, 1902?</b><span>Pudo ser hijo de uno de los tres. Falta la prueba</span></div></div></div>
+<div><h3>Posible rama: Alconchel</h3><p class="lead">Aquí el salto hasta 1902 es más largo.</p><div class="fam">
+<div class="p"><b>Gabriel Gómez-Landero y Micaela Malpica</b><span>Él, de Alconchel</span></div><div class="v"></div>
+<div class="p"><b>Francisco Gómez-Landero y Malpica y Juana Padilla Romero</b><span>Él, de Alconchel</span></div><div class="v"></div>
+<div class="p"><b>Julián (1820), Marcelina y Francisco</b><span>Julián se casó con Rita Peixoto. Su hijo Miguel nació en 1866</span></div><div class="v"></div>
+<div class="p dash"><b>¿Francisco, 1902?</b><span>Falta la prueba</span></div></div>
+<p class="lead">De Alconchel era también Rosendo Gómez-Landero Vera (hacia 1855–1917), con hijos nacidos en 1871, 1873 y 1875. No sabemos cómo enlaza con los demás.</p></div>
+</div></div></section>
+
+<section class="so" id="preguntas"><div class="w"><h2>Lo que falta, y quién puede saberlo</h2>
+<p class="lead">Cualquier detalle ayuda: un nombre suelto, un pueblo, un mote o una foto con algo escrito por detrás.</p>
+<div class="g">
+<div><h3>Marisol</h3><p>¿Tenía tu padre, Vicente, un hermano llamado Santiago? ¿Se llamaban tus abuelos Rafael y Aurelia? ¿Cuál era el segundo apellido de tu madre?</p></div>
+<div><h3>Dolores</h3><p>¿Cómo se llamaban los padres de Francisco y los de Consuelo? ¿Te suenan Valverde de Leganés o Alconchel? ¿Cuándo vinieron a Sevilla?</p></div>
+<div><h3>Rama Rojas</h3><p>¿Cuáles eran los segundos apellidos de Manuel Rojas y Sabina Torres? ¿Eran de Badajoz capital o de un pueblo? ¿Nombra el libro a sus padres?</p></div>
+<div><h3>Rama Serrano</h3><p>¿Tenía Dolores nombre artístico? ¿Cómo se llamaba el bar y en qué calle estaba? ¿De dónde era Benjamín Serrano?</p></div>
+</div></div></section>
+
+<style>
+.bars{margin-top:22px;display:grid;gap:16px}.bar em{font-style:normal;color:var(--soft)}
+.bar i{display:block;position:relative;height:18px;margin-top:5px;background:var(--line);border-radius:3px}
+.bar i::before{content:"";position:absolute;inset-block:0;left:calc((var(--a) - 1550)/475*100%);width:calc((var(--z) - var(--a))/475*100%);background:var(--k);border-radius:3px}
+.ax{position:relative;height:22px;color:var(--soft);font-size:15px;margin-top:6px}.ax span{position:absolute;transform:translateX(-50%)}
+#papeles h3{margin-top:44px}#papeles .g h3{margin-top:0}
+</style>
+<section id="papeles"><div class="w"><h2>Los papeles que pueden llevarnos más atrás</h2>
+<p class="lead">Las inscripciones de nacimiento de esa época suelen nombrar a los padres y a los cuatro abuelos. Hay que pedir el certificado <strong>literal</strong>. Los del Registro Civil <a href="https://www.mjusticia.gob.es/gl/ciudadania/registros/rexistro-civil-central">son gratuitos</a>.</p>
+<div class="g" style="--m:225px">
+<div><h3>Los cuatro abuelos</h3><p>Manuel y Marisol, en el Registro Civil de Badajoz. Benjamín y Dolores, en el de Sevilla. Con los cuatro podrían salir hasta 16 tatarabuelos.</p></div>
+<div><h3>Francisco y Consuelo</h3><p>Sus bautismos, de 1902 y 1912, ya se pueden consultar. Hay libros de esas fechas de Badajoz ciudad, Valverde de Leganés y Alconchel.</p></div>
+<div><h3>Vicente</h3><p>Su bautismo o su nacimiento diría si sus padres eran Rafael y Aurelia. El original de Santiago se ve en un centro de FamilySearch o una biblioteca afiliada.</p></div>
+<div><h3>Dolores, de Lora</h3><p>Los libros parroquiales antiguos de Lora se perdieron. Hay que pedir su nacimiento al Registro Civil de Lora del Río.</p></div>
+</div>
+<h3>Qué años cubre cada archivo</h3>
+<div class="bars">
+<div class="bar"><b>Registro Civil, toda España</b> <em>desde 1871</em><i style="--a:1871;--z:2025;--k:var(--sol)"></i></div>
+<div class="bar"><b>Badajoz, Santa María la Real, bautismos</b> <em>1554–1922</em><i style="--a:1554;--z:1922;--k:var(--azulT)"></i></div>
+<div class="bar"><b>Badajoz, San Andrés, matrimonios</b> <em>1564–1917</em><i style="--a:1564;--z:1917;--k:var(--azulT)"></i></div>
+<div class="bar"><b>Badajoz, San Andrés, bautismos</b> <em>1865–1921</em><i style="--a:1865;--z:1921;--k:var(--azulT)"></i></div>
+<div class="bar"><b>Alconchel, bautismos</b> <em>1610–1931</em><i style="--a:1610;--z:1931;--k:var(--carT)"></i></div>
+<div class="bar"><b>Valverde de Leganés, bautismos</b> <em>1701–1921</em><i style="--a:1701;--z:1921;--k:var(--carT)"></i></div>
+<div class="bar"><b>Lora del Río, padrones de habitantes</b> <em>1644–1847</em><i style="--a:1644;--z:1847;--k:var(--carT)"></i></div>
+<div class="bar"><b>Lora del Río, nacimientos, bodas y defunciones</b> <em>1841–1870</em><i style="--a:1841;--z:1870;--k:var(--carT)"></i></div>
+<div class="ax"><span style="left:0;transform:none">1550</span><span style="left:31.6%">1700</span><span style="left:63.2%">1850</span><span style="right:0;transform:none">2025</span></div>
+</div>
+<p class="lead">Puede faltar algún año suelto. El archivo eclesiástico de Badajoz abre las citas de enero a partir del 11 de enero de 2027 y no enseña documentos de menos de 100 años.</p>
+</div></section>
+
+<style>#fuentes ul{margin:18px 0 0;padding-left:20px;columns:2 340px;column-gap:48px}#fuentes li{margin-bottom:9px;break-inside:avoid}#fuentes .w{border-top:1px solid var(--line)}</style>
+<section id="fuentes"><div class="w"><h2>De dónde sale cada cosa</h2>
+<p class="lead">Los nombres del árbol, los oficios y casi todas las fechas los ha contado la familia. Lo demás viene de estas fuentes. Los árboles de FamilySearch los suben usuarios y no citan partidas.</p>
+<ul>
+<li><a href="https://es.wikipedia.org/wiki/Manuel_Rojas_Torres">Manuel Rojas Torres, en Wikipedia</a></li>
+<li><a href="http://personajesdebadajoz.blogspot.com/2018/10/manuel-rojas-torres.html">Manuel Rojas Torres, en Personajes de Badajoz</a></li>
+<li><a href="https://elblogdechano.com/2017/01/15/badajoz-y-sus-esculturas/">El busto de Manuel Rojas</a></li>
+<li><a href="https://www.familysearch.org/ark:/61903/1:1:664F-VL7F?lang=es">Bautismo de Santiago Hinchado, en FamilySearch</a></li>
+<li><a href="https://www.familysearch.org/es/tree/person/details/PDRZ-MQ7">Rama de Valverde de Leganés, en FamilySearch</a></li>
+<li><a href="https://www.familysearch.org/es/tree/person/details/PD5W-8KY">Rama de Alconchel, en FamilySearch</a></li>
+<li><a href="https://heraldicapellido.com/L2/Landero.htm">Escribanos de apellido Landero</a></li>
+<li><a href="https://dialnet.unirioja.es/descarga/articulo/8415199.pdf">Vicente Gómez Landero y la catedral de Badajoz</a></li>
+<li><a href="https://dialnet.unirioja.es/descarga/articulo/8597319.pdf">Francisco Gómez Landero, militar y concejal</a></li>
+<li><a href="https://archivoeclesiastico.meridabadajoz.net/wp-content/uploads/2025/01/ENTABLES.pdf">Expediente de Marcelina, archivo eclesiástico</a></li>
+<li><a href="https://ramhg.es/wp-content/uploads/2024/09/movimiento-nobiliario-1941.pdf">Nacimiento de Alfredo Gómez-Landero Gaytán</a></li>
+<li><a href="https://archivoeclesiastico.meridabadajoz.net/registros-parroquiales/">Libros parroquiales de Badajoz y provincia</a></li>
+<li><a href="https://www.hidalgoysuarez.es/2022/04/26/archivos-210-archivo-municipal-de-lora-del-rio/">Qué se conserva y qué se perdió en Lora del Río</a></li>
+<li><a href="https://xn--bibliotecadigitallorea-4ec.es/product-category/archivos-historicos/">Registros de Lora, Biblioteca Digital Loreña</a></li>
+<li><a href="https://archivo.dipusevilla.es/index.php/padrones-de-habitantes">Padrones de Lora, Diputación de Sevilla</a></li>
+</ul>
+<p class="lead">Última actualización: 29 de diciembre de 2026.</p></div></section>
+</main>
+</body>
+</html>
